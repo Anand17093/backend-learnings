@@ -1,1 +1,1 @@
-Booking status: PENDING
+Booking status: CONFIRMED
