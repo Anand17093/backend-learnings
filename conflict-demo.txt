@@ -1,1 +1,1 @@
-Booking status: CANCELLED
+Booking status: CONFIRMED
