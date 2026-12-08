@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Build output
+dist/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
