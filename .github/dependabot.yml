@@ -1,0 +1,30 @@
+version: 2
+
+updates:
+  # Root project dependencies
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - dependencies
+
+  # Stage 0 tooling lab dependencies
+  - package-ecosystem: npm
+    directory: /labs/stage-0-tooling
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    labels:
+      - dependencies
+      - learning-lab
+
+  # GitHub Actions updates
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - ci
